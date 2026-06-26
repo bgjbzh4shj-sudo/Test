@@ -1,175 +1,176 @@
 MAIN_STYLE = """
 QMainWindow, QWidget {
-    background-color: #050d1a;
-    color: #c8e6ff;
-    font-family: 'Consolas', 'Courier New', monospace;
+    background-color: #eef3fa;
+    color: #1a3050;
+    font-family: 'Segoe UI', 'Helvetica Neue', 'Arial', sans-serif;
+    font-size: 13px;
 }
 
-QScrollArea {
-    border: none;
-    background: transparent;
-}
+QScrollArea { border: none; background: transparent; }
 
 QScrollBar:vertical {
-    background: #0a1628;
+    background: #dce8f5;
     width: 6px;
     border-radius: 3px;
 }
-
 QScrollBar::handle:vertical {
-    background: #00aaff;
+    background: #88b8e0;
     border-radius: 3px;
     min-height: 20px;
 }
-
-QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
-    height: 0px;
-}
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical { height: 0px; }
 
 QLineEdit {
-    background-color: #0a1a2e;
-    border: 1px solid #005580;
-    border-radius: 20px;
+    background: #ffffff;
+    border: 2px solid #ccdff0;
+    border-radius: 22px;
     padding: 10px 18px;
-    color: #c8e6ff;
+    color: #1a3050;
     font-size: 13px;
-    selection-background-color: #0066aa;
+    selection-background-color: #99c4e8;
 }
-
 QLineEdit:focus {
-    border: 1px solid #00aaff;
-    background-color: #0d2040;
+    border: 2px solid #0077cc;
+    background: #f5faff;
 }
 
 QPushButton {
-    background-color: transparent;
-    border: 1px solid #00aaff;
-    border-radius: 20px;
-    color: #00aaff;
+    background-color: #0077cc;
+    border: none;
+    border-radius: 18px;
+    color: #ffffff;
     font-size: 13px;
     font-weight: bold;
-    padding: 8px 20px;
+    padding: 9px 22px;
 }
-
-QPushButton:hover {
-    background-color: #003355;
-    border-color: #00d4ff;
-    color: #00d4ff;
-}
-
-QPushButton:pressed {
-    background-color: #00aaff;
-    color: #050d1a;
-}
-
-QPushButton:disabled {
-    border-color: #223344;
-    color: #223344;
-}
+QPushButton:hover { background-color: #0066bb; }
+QPushButton:pressed { background-color: #005599; }
+QPushButton:disabled { background-color: #c8d8e8; color: #8899aa; }
 
 #micButton {
-    border-radius: 28px;
-    min-width: 56px;
-    max-width: 56px;
-    min-height: 56px;
-    max-height: 56px;
-    font-size: 22px;
-    border: 2px solid #00aaff;
+    border-radius: 26px;
+    min-width: 52px; max-width: 52px;
+    min-height: 52px; max-height: 52px;
+    font-size: 20px;
+    background-color: #e8f2fc;
+    border: 2px solid #99c4e0;
+    color: #0077cc;
 }
-
-#micButton:hover {
-    background-color: #001a2e;
-    border-color: #00d4ff;
-}
-
+#micButton:hover { background-color: #d0e8f8; border-color: #0077cc; }
 #micButton[listening="true"] {
-    background-color: #001a0d;
-    border-color: #00ff88;
-    color: #00ff88;
+    background-color: #e0faf0;
+    border-color: #00aa55;
+    color: #00aa55;
 }
 
 #clearButton {
-    border-radius: 16px;
-    min-width: 32px;
-    max-width: 32px;
-    min-height: 32px;
-    max-height: 32px;
-    font-size: 14px;
-    padding: 0px;
-    border-color: #334455;
-    color: #445566;
+    border-radius: 14px;
+    min-width: 28px; max-width: 28px;
+    min-height: 28px; max-height: 28px;
+    font-size: 13px; padding: 0px;
+    background-color: #dde8f5;
+    color: #8899aa;
 }
-
-#clearButton:hover {
-    border-color: #ff4444;
-    color: #ff4444;
-}
+#clearButton:hover { background-color: #fce8e8; color: #cc3333; }
 
 QLabel#titleLabel {
-    font-size: 18px;
+    font-size: 20px;
     font-weight: bold;
-    letter-spacing: 4px;
-    color: #00d4ff;
+    letter-spacing: 5px;
+    color: #ffffff;
+}
+QLabel#subtitleLabel {
+    font-size: 9px;
+    color: #7799bb;
+    letter-spacing: 2px;
 }
 
 QLabel#statusLabel {
     font-size: 11px;
-    color: #336688;
+    font-weight: bold;
     letter-spacing: 1px;
+    padding: 4px 12px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.1);
+    color: #aaccee;
 }
-
-QLabel#statusLabel[status="ready"] { color: #00aaff; }
-QLabel#statusLabel[status="listening"] { color: #00ff88; }
-QLabel#statusLabel[status="thinking"] { color: #ffaa00; }
-QLabel#statusLabel[status="speaking"] { color: #ff6600; }
-QLabel#statusLabel[status="error"] { color: #ff3333; }
+QLabel#statusLabel[status="ready"]     { color: #66bbff; background: rgba(0,120,220,0.15); }
+QLabel#statusLabel[status="listening"] { color: #00dd77; background: rgba(0,180,80,0.15); }
+QLabel#statusLabel[status="thinking"]  { color: #ffaa22; background: rgba(220,140,0,0.15); }
+QLabel#statusLabel[status="speaking"]  { color: #22aaff; background: rgba(0,150,255,0.15); }
+QLabel#statusLabel[status="error"]     { color: #ff5555; background: rgba(200,0,0,0.15); }
 
 QFrame#headerFrame {
-    background-color: #020810;
-    border-bottom: 1px solid #001a33;
+    background-color: #0d2240;
+    border-bottom: 2px solid #1a4070;
 }
-
 QFrame#inputFrame {
-    background-color: #020810;
-    border-top: 1px solid #001a33;
+    background-color: #ffffff;
+    border-top: 1px solid #dce8f5;
+}
+QFrame#rightPanel {
+    background-color: #f0f6fd;
+    border-left: 1px solid #dce8f5;
+}
+QFrame#healthCard {
+    background: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #dce8f5;
+}
+QLabel#sectionLabel {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #7799bb;
+}
+QLabel#orbitStateLabel {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #99aabb;
 }
 
-QFrame#chatFrame {
-    background-color: transparent;
+QPushButton#editHealthBtn {
+    background-color: #f0f6fc;
+    border: 1px solid #ccdde8;
+    border-radius: 10px;
+    color: #5588aa;
+    font-size: 11px;
+    padding: 5px 14px;
 }
+QPushButton#editHealthBtn:hover { background-color: #e0eef8; border-color: #0077cc; color: #0077cc; }
 """
 
 USER_BUBBLE = """
-    background-color: #0a2040;
-    border: 1px solid #004488;
-    border-radius: 14px;
+    background-color: #dceeff;
+    border: 1px solid #aacce8;
+    border-radius: 16px;
     border-bottom-right-radius: 4px;
     padding: 10px 14px;
-    color: #a8d8ff;
+    color: #0d2a50;
     font-size: 13px;
     line-height: 1.5;
 """
 
 JARVIS_BUBBLE = """
-    background-color: #001228;
-    border: 1px solid #003366;
-    border-radius: 14px;
+    background-color: #ffffff;
+    border: 1px solid #ccdde8;
+    border-radius: 16px;
     border-bottom-left-radius: 4px;
     padding: 10px 14px;
-    color: #c8e6ff;
+    color: #1a3050;
     font-size: 13px;
     line-height: 1.5;
 """
 
 SYSTEM_BUBBLE = """
-    background-color: #0a1a0a;
-    border: 1px solid #004422;
+    background-color: #f0faf5;
+    border: 1px solid #bbe8cc;
     border-radius: 8px;
     padding: 6px 12px;
-    color: #00aa55;
+    color: #226644;
     font-size: 11px;
     font-style: italic;
 """
 
-SENDER_LABEL_USER = "color: #4499cc; font-size: 10px; font-weight: bold; letter-spacing: 1px; margin-bottom: 2px;"
-SENDER_LABEL_JARVIS = "color: #00aaff; font-size: 10px; font-weight: bold; letter-spacing: 1px; margin-bottom: 2px;"
+SENDER_LABEL_USER = "color: #2277cc; font-size: 10px; font-weight: bold; letter-spacing: 1px; margin-bottom: 2px;"
+SENDER_LABEL_JARVIS = "color: #0055aa; font-size: 10px; font-weight: bold; letter-spacing: 1px; margin-bottom: 2px;"
